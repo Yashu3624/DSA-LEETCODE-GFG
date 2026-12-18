@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2126-destroying-asteroids](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2126-destroying-asteroids/) | Medium |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2257-count-unguarded-cells-in-the-grid/) | Medium |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3660-jump-game-ix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3660-jump-game-ix/) | Medium |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0788-rotated-digits](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0788-rotated-digits/) | Medium |
 | [1340-jump-game-v](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1340-jump-game-v/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3660-jump-game-ix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3660-jump-game-ix/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -109,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -139,4 +142,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
