@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0419-battleships-in-a-board](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1340-jump-game-v](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1340-jump-game-v/) | Hard |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -32,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0001-two-sum/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
@@ -64,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0018-4sum/) | Medium |
+| [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1340-jump-game-v](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1340-jump-game-v/) | Hard |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
@@ -89,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0018-4sum/) | Medium |
 | [0061-rotate-list](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0061-rotate-list/) | Medium |
+| [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1861-rotating-the-box](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1861-rotating-the-box/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
@@ -171,5 +175,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->
