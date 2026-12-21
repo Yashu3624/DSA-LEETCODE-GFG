@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0001-two-sum/) | Easy |
+| [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0048-rotate-image](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0048-rotate-image/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0419-battleships-in-a-board](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0419-battleships-in-a-board/) | Medium |
@@ -60,6 +61,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [1340-jump-game-v](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1340-jump-game-v/) | Hard |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
@@ -82,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0061-rotate-list](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0061-rotate-list/) | Medium |
 | [1861-rotating-the-box](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1861-rotating-the-box/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
