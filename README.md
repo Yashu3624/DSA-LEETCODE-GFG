@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0018-4sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0042-trapping-rain-water/) | Hard |
 | [0048-rotate-image](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0048-rotate-image/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0419-battleships-in-a-board](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0419-battleships-in-a-board/) | Medium |
@@ -93,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0018-4sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0061-rotate-list/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1861-rotating-the-box](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1861-rotating-the-box/) | Medium |
@@ -105,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0042-trapping-rain-water/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0788-rotated-digits](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0788-rotated-digits/) | Medium |
 | [1340-jump-game-v](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1340-jump-game-v/) | Hard |
@@ -170,10 +173,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0042-trapping-rain-water/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0042-trapping-rain-water/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
