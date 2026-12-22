@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0018-4sum/) | Medium |
 | [0048-rotate-image](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0048-rotate-image/) | Medium |
@@ -89,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0018-4sum/) | Medium |
 | [0061-rotate-list](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0061-rotate-list/) | Medium |
@@ -120,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0011-container-with-most-water/) | Medium |
 | [2126-destroying-asteroids](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2126-destroying-asteroids/) | Medium |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 ## Binary Search
