@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1861-rotating-the-box](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1861-rotating-the-box/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2126-destroying-asteroids](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2126-destroying-asteroids/) | Medium |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2257-count-unguarded-cells-in-the-grid/) | Medium |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0454-4sum-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0454-4sum-ii/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
@@ -59,6 +61,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0796-rotate-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
@@ -191,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
