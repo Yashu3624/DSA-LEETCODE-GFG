@@ -139,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0278-first-bad-version/) | Easy |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -203,4 +204,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
