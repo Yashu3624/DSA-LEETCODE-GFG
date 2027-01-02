@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0419-battleships-in-a-board](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0454-4sum-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0454-4sum-ii/) | Medium |
+| [0542-01-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0542-01-matrix/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1340-jump-game-v](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1340-jump-game-v/) | Hard |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -89,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0048-rotate-image](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0048-rotate-image/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0419-battleships-in-a-board](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0419-battleships-in-a-board/) | Medium |
+| [0542-01-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0542-01-matrix/) | Medium |
 | [1861-rotating-the-box](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1861-rotating-the-box/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2257-count-unguarded-cells-in-the-grid/) | Medium |
@@ -118,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0042-trapping-rain-water/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0542-01-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0542-01-matrix/) | Medium |
 | [0788-rotated-digits](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0788-rotated-digits/) | Medium |
 | [1340-jump-game-v](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1340-jump-game-v/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -126,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0542-01-matrix](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0542-01-matrix/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 ## Number Theory
