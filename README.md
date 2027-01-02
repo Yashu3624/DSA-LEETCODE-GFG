@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0454-4sum-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0454-4sum-ii/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
@@ -61,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/0796-rotate-string/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Yashu3624/DSA-LEETCODE-GFG/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
